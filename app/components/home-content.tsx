@@ -17,7 +17,7 @@ const featuredApps = [
     logoSrc: '/images/barrelconnect-logo.png',
     accentColor: '#85d5ff',
     status: 'live' as const,
-    primaryAction: { label: 'App Store', href: 'https://apps.apple.com/us/app/barrelconnect/id6742752498', icon: 'download' as const },
+    primaryAction: { label: 'App Store', href: 'https://apps.apple.com/us/app/barrel-connect/id6759174928', icon: 'download' as const },
     secondaryAction: { label: 'Visit Website', href: 'https://www.barrelconnect.pro/' },
   },
   {
